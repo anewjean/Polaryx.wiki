@@ -1,3 +1,3 @@
 Welcome to the Polaryx wiki!
 시스템 아키텍쳐
-<img width="8652" height="7008" alt="image" src="https://github.com/user-attachments/assets/2a1f0229-1eb1-4306-90b6-4b0d68feefe7" />
+![Polaryx 시스템 아키텍쳐 001](https://github.com/user-attachments/assets/6a24caa2-23b7-4dc8-93fc-2e92f6f6e2b5)
